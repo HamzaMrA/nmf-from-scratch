@@ -1,0 +1,3 @@
+k =  5 | NMF hata 0.1651 | PCA hata 0.1634 | H sıfıra yakın 8.4% | negatif oran: NMF 0.0%, PCA 57.2%
+k = 10 | NMF hata 0.1450 | PCA hata 0.1419 | H sıfıra yakın 15.6% | negatif oran: NMF 0.0%, PCA 54.3%
+k = 20 | NMF hata 0.1225 | PCA hata 0.1177 | H sıfıra yakın 26.1% | negatif oran: NMF 0.0%, PCA 52.1%
